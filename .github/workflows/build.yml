@@ -54,8 +54,8 @@ jobs:
           - x86_64
           
         sdk:
-          - 24.10.2
-          #- SNAPSHOT
+          - 25.12.6
+          - SNAPSHOT
 
     steps:
       - uses: actions/checkout@v6
